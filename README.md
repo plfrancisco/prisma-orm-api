@@ -1,4 +1,4 @@
-# API ORM
+# API com Prisma ORM
 
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -35,7 +35,7 @@ não foram implementadas.
 ## Estrutura do projeto
 
 ```
-apiOrm/
+prisma-orm-api/
 ├── prisma/
 │   ├── migrations/
 │   └── schema.prisma
@@ -49,8 +49,8 @@ apiOrm/
 Pré-requisitos: Node.js 20+ e MySQL em execução.
 
 ```bash
-git clone https://github.com/plfrancisco/apiOrm.git
-cd apiOrm
+git clone https://github.com/plfrancisco/prisma-orm-api.git
+cd prisma-orm-api
 
 # Instalar dependências
 npm install
